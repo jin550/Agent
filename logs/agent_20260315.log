@@ -1,0 +1,9 @@
+2026-03-15 13:17:13,409 - agent - INFO - logger_handler.py:53 - 信息日志
+2026-03-15 13:17:13,409 - agent - ERROR - logger_handler.py:54 - 错误日志
+2026-03-15 13:17:13,409 - agent - WARNING - logger_handler.py:55 - 警告日志
+2026-03-15 13:17:13,409 - agent - DEBUG - logger_handler.py:56 - 调试日志
+2026-03-15 13:17:27,724 - agent - INFO - logger_handler.py:53 - 信息日志
+2026-03-15 13:17:27,724 - agent - ERROR - logger_handler.py:54 - 错误日志
+2026-03-15 13:17:27,724 - agent - WARNING - logger_handler.py:55 - 警告日志
+2026-03-15 13:17:27,724 - agent - DEBUG - logger_handler.py:56 - 调试日志
+2026-03-15 16:26:22,455 - agent - ERROR - prompt_loader.py:40 - [load_report_prompts]解析报告生成提示词出错，[Errno 2] No such file or directory: '/home/jin/xiangmu/damoxing/AGENT/str'
